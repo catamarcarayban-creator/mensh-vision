@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "BX",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-11-19",
+  "status": "triggered",
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 118.11,
+  "level": 117.48,
+  "interval": "5m",
+  "opening_range": {
+    "high": 117.48,
+    "low": 114.9,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-11-19T16:04:49Z",
+  "reason": "the 9:45 bar closed above the range high"
+}
